@@ -1,5 +1,10 @@
 # 💚 Oasis Infobyte — Data Science Internship
 
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&labelColor=2b2b2b&logo=jupyter&logoColor=white" alt="Jupyter">
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&labelColor=2b2b2b&logo=pandas&logoColor=white" alt="pandas">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&labelColor=2b2b2b&logo=scikitlearn&logoColor=white" alt="scikit--learn"></p>
+
 ## 📊 Data Science Internship Projects
 
 Welcome to my **Data Science Internship Portfolio** at **Oasis Infobyte**.
